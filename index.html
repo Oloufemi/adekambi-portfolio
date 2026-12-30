@@ -41,11 +41,15 @@
       </button>
 
       <nav id="menu" class="nav" aria-label="Navigation principale">
-        <a href="#accueil">Accueil</a>
-        <a href="#about">À propos</a>
-        <a href="#projets">Projets</a>
-        <a href="#contact">Contact</a>
-        <a href="CV-Oloufemi-ADEKAMBI.pdf" class="nav-cta" download>Télécharger le CV</a>
+        <a href="#accueil" data-i18n="navHome">Accueil</a>
+        <a href="#about" data-i18n="navAbout">À propos</a>
+        <a href="#projets" data-i18n="navProjects">Projets</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <a href="CV-Oloufemi-ADEKAMBI.pdf" class="nav-cta" download data-i18n="navDownloadCv">Télécharger le CV</a>
+        <div class="lang-toggle" role="group" aria-label="Choix de la langue" data-i18n-aria-label="langToggleLabel">
+          <button type="button" class="lang-btn" data-lang-option="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang-option="en" aria-pressed="false">EN</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -56,33 +60,33 @@
     <section id="accueil" class="hero">
       <div class="container hero-grid">
         <div class="hero-text reveal">
-          <span class="badge">
+          <span class="badge" data-i18n="heroBadge">
             <span class="pulse" aria-hidden="true"></span>
             Disponible ASAP
           </span>
           <h1>
-            <span class="eyebrow">Développeur Fullstack JavaScript</span>
+            <span class="eyebrow" data-i18n="heroEyebrow">Développeur Fullstack JavaScript</span>
             Oloufemi Romaric <span class="accent">ADEKAMBI</span>
           </h1>
-          <p class="lead">
+          <p class="lead" data-i18n="heroLead">
             8 ans à construire des interfaces et APIs pour la banque, l'assurance et l'énergie.
             Angular · Node.js · GraphQL. Prêt pour vos projets à fort impact.
           </p>
           <div class="cta-row">
-            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
-            <a href="#contact" class="btn btn-ghost">Me contacter</a>
-            <a href="CV-Oloufemi-ADEKAMBI.pdf" class="btn btn-link" download>↓ Télécharger le CV</a>
+            <a href="#projets" class="btn btn-primary" data-i18n="ctaSeeProjects">Voir mes projets</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="ctaContactMe">Me contacter</a>
+            <a href="CV-Oloufemi-ADEKAMBI.pdf" class="btn btn-link" download data-i18n="heroDownloadCv">↓ Télécharger le CV</a>
           </div>
           <ul class="hero-stats" role="list">
-            <li><strong>8+</strong><span>ans d'expérience</span></li>
-            <li><strong>4</strong><span>clients grands comptes</span></li>
-            <li><strong>Angular 5→18</strong><span>veille continue</span></li>
+            <li><strong>8+</strong><span data-i18n="statYearsLabel">ans d'expérience</span></li>
+            <li><strong>4</strong><span data-i18n="statClientsLabel">clients grands comptes</span></li>
+            <li><strong>Angular 5→18</strong><span data-i18n="statWatchLabel">veille continue</span></li>
           </ul>
         </div>
 
         <div class="hero-portrait reveal">
           <div class="portrait-shell">
-            <img src="assets/img/profile.png" alt="Portrait d'Oloufemi Romaric ADEKAMBI" width="320" height="400" />
+            <img src="assets/img/profile.png" alt="Portrait d'Oloufemi Romaric ADEKAMBI" data-i18n-alt="portraitAlt" width="320" height="400" />
             <svg class="portrait-ring" viewBox="0 0 320 320" aria-hidden="true">
               <circle cx="160" cy="160" r="150" fill="none" stroke="#d4ff3a" stroke-width="3" stroke-dasharray="8 14"/>
             </svg>
@@ -94,7 +98,7 @@
         </div>
       </div>
 
-      <a href="#about" class="scroll-hint" aria-label="Aller à la section À propos">
+      <a href="#about" class="scroll-hint" aria-label="Aller à la section À propos" data-i18n-aria-label="scrollHintLabel">
         <span></span>
       </a>
     </section>
@@ -104,45 +108,45 @@
       <div class="container">
         <header class="section-head reveal">
           <span class="section-num">01</span>
-          <h2>À propos</h2>
-          <p class="section-sub">Un développeur à l'aise des deux côtés de la stack, obsédé par la qualité du code et l'expérience utilisateur.</p>
+          <h2 data-i18n="aboutTitle">À propos</h2>
+          <p class="section-sub" data-i18n="aboutSubtitle">Un développeur à l'aise des deux côtés de la stack, obsédé par la qualité du code et l'expérience utilisateur.</p>
         </header>
 
         <div class="about-grid">
           <div class="about-bio reveal">
-            <p>
+            <p data-i18n="aboutBioP1">
               Cela fait <strong>8 ans</strong> que je m'épanouis en tant que développeur Fullstack JavaScript
               sur des projets variés dans la <strong>banque</strong>, l'<strong>assurance</strong> et l'<strong>énergie</strong>.
               De la refonte d'applications legacy à la mise en place d'architectures micro-frontend à l'échelle nationale,
               je mets mon expertise Angular et Node.js au service d'équipes produit exigeantes.
             </p>
-            <p>
+            <p data-i18n="aboutBioP2">
               Aujourd'hui je souhaite apporter cette expertise sur de nouveaux projets à fort impact :
               produits visibles, utilisateurs nombreux, équipes qui challengent.
             </p>
 
-            <h3 class="about-sub">Parcours académique</h3>
+            <h3 class="about-sub" data-i18n="eduTitle">Parcours académique</h3>
             <ul class="timeline">
               <li>
                 <span class="t-year">2016–2017</span>
-                <div><strong>ISTIC — Université de Rennes 1</strong><br/>Master Génie Logiciel · parcours en alternance</div>
+                <div data-i18n="eduItem1"><strong>ISTIC — Université de Rennes 1</strong><br/>Master Génie Logiciel · parcours en alternance</div>
               </li>
               <li>
                 <span class="t-year">2015–2016</span>
-                <div><strong>UFR — Université de Rouen</strong><br/>Master Génie Logiciel</div>
+                <div data-i18n="eduItem2"><strong>UFR — Université de Rouen</strong><br/>Master Génie Logiciel</div>
               </li>
               <li>
                 <span class="t-year">2011–2015</span>
-                <div><strong>Faculté des Sciences et Techniques de Fès</strong><br/>Licence Génie Informatique</div>
+                <div data-i18n="eduItem3"><strong>Faculté des Sciences et Techniques de Fès</strong><br/>Licence Génie Informatique</div>
               </li>
             </ul>
           </div>
 
           <div class="about-skills reveal">
-            <h3 class="about-sub">Compétences techniques</h3>
+            <h3 class="about-sub" data-i18n="skillsTitle">Compétences techniques</h3>
 
             <div class="skill-group">
-              <h4>Langages</h4>
+              <h4 data-i18n="skillLangages">Langages</h4>
               <ul class="tags">
                 <li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li>
                 <li>GraphQL</li><li>MySQL</li><li>SASS</li>
@@ -150,21 +154,21 @@
             </div>
 
             <div class="skill-group">
-              <h4>Front &amp; Responsive</h4>
+              <h4 data-i18n="skillFrontResponsive">Front &amp; Responsive</h4>
               <ul class="tags">
                 <li>HTML5</li><li>CSS3</li><li>Media queries</li><li>Flexbox</li><li>Grid</li>
               </ul>
             </div>
 
             <div class="skill-group">
-              <h4>Frameworks</h4>
+              <h4 data-i18n="skillFrameworks">Frameworks</h4>
               <ul class="tags">
                 <li>Angular (v5 → v18)</li>
               </ul>
             </div>
 
             <div class="skill-group">
-              <h4>Librairies</h4>
+              <h4 data-i18n="skillLibs">Librairies</h4>
               <ul class="tags">
                 <li>Express.js</li><li>Jest</li><li>Jasmine &amp; Karma</li><li>RxJs</li>
                 <li>NgXs</li><li>Fp-Ts</li><li>Prettier</li><li>ESLint</li><li>SerenityJs</li>
@@ -172,15 +176,15 @@
             </div>
 
             <div class="skill-group">
-              <h4>Qualité</h4>
+              <h4 data-i18n="skillQuality">Qualité</h4>
               <ul class="tags">
-                <li>Tests unitaires</li><li>Craftsmanship (DRY, KISS)</li>
-                <li>Revues de code (MR/PR)</li><li>Pair programming</li>
+                <li data-i18n="qualityTag1">Tests unitaires</li><li>Craftsmanship (DRY, KISS)</li>
+                <li data-i18n="qualityTag3">Revues de code (MR/PR)</li><li>Pair programming</li>
               </ul>
             </div>
 
             <div class="skill-group">
-              <h4>Industrialisation</h4>
+              <h4 data-i18n="skillIndustrialisation">Industrialisation</h4>
               <ul class="tags">
                 <li>GitLab CI/CD</li><li>Jenkins</li><li>Docker</li>
                 <li>SonarQube</li><li>Bitbucket</li><li>Git</li>
@@ -196,8 +200,8 @@
       <div class="container">
         <header class="section-head reveal">
           <span class="section-num">02</span>
-          <h2>Projets &amp; missions</h2>
-          <p class="section-sub">Quatre missions qui résument les 8 dernières années — de la gestion d'incidents nationaux à la refonte d'assurance crédit.</p>
+          <h2 data-i18n="projectsTitle">Projets &amp; missions</h2>
+          <p class="section-sub" data-i18n="projectsSubtitle">Quatre missions qui résument les 8 dernières années — de la gestion d'incidents nationaux à la refonte d'assurance crédit.</p>
         </header>
 
         <div class="project-grid">
@@ -215,11 +219,11 @@
             <div class="project-body">
               <div class="project-meta">
                 <span class="client">RTE</span>
-                <span class="period">Mai 2022 → aujourd'hui</span>
+                <span class="period" data-i18n="period1">Mai 2022 → aujourd'hui</span>
               </div>
-              <h3>PLASMA — Gestion du patrimoine national</h3>
-              <p class="role">Lead Dev front-end Angular</p>
-              <p>
+              <h3 data-i18n="project1Title">PLASMA — Gestion du patrimoine national</h3>
+              <p class="role" data-i18n="project1Role">Lead Dev front-end Angular</p>
+              <p data-i18n="project1Desc">
                 Outil national permettant aux collaborateurs RTE de déclarer et suivre des incidents,
                 et d'accéder à toutes les informations sur le patrimoine matériel (équipements, sites).
                 Mise en place de <strong>6 micro-frontends</strong> et <strong>3 librairies</strong> partagées.
@@ -245,11 +249,11 @@
             <div class="project-body">
               <div class="project-meta">
                 <span class="client">Allianz Trade</span>
-                <span class="period">Fév 2021 → Juin 2022</span>
+                <span class="period" data-i18n="period2">Fév 2021 → Juin 2022</span>
               </div>
-              <h3>QIRIN — Refonte de l'assurance crédit</h3>
-              <p class="role">Développeur Senior Fullstack</p>
-              <p>
+              <h3 data-i18n="project2Title">QIRIN — Refonte de l'assurance crédit</h3>
+              <p class="role" data-i18n="project2Role">Développeur Senior Fullstack</p>
+              <p data-i18n="project2Desc">
                 Refonte complète de l'application legacy <em>IRP</em> de traitement des demandes d'assurance crédit.
                 Développement de composants front, d'endpoints GraphQL et déploiement AWS en autonomie.
               </p>
@@ -276,11 +280,11 @@
             <div class="project-body">
               <div class="project-meta">
                 <span class="client">IT Caisse d'Épargne — Lyon</span>
-                <span class="period">Août 2019 → Jan 2021</span>
+                <span class="period" data-i18n="period3">Août 2019 → Jan 2021</span>
               </div>
-              <h3>Purple Rave &amp; FCW — Signature et contact bancaires</h3>
-              <p class="role">Senior développeur front-end Angular</p>
-              <p>
+              <h3 data-i18n="project3Title">Purple Rave &amp; FCW — Signature et contact bancaires</h3>
+              <p class="role" data-i18n="project3Role">Senior développeur front-end Angular</p>
+              <p data-i18n="project3Desc">
                 <strong>Purple Rave</strong> : module de signature à distance d'actes de vente bancaires.
                 <strong>FCW</strong> : formulaire de contact web mutualisé pour toutes les Caisses d'Épargne et Banques Populaires,
                 qui s'adapte aux spécificités de chaque banque.
@@ -307,11 +311,11 @@
             <div class="project-body">
               <div class="project-meta">
                 <span class="client">IT Caisse d'Épargne — Rennes</span>
-                <span class="period">Sept 2016 → Juillet 2018</span>
+                <span class="period" data-i18n="period4">Sept 2016 → Juillet 2018</span>
               </div>
-              <h3>HUB &amp; Cartes Bancaires — CENET</h3>
-              <p class="role">Développeur Fullstack</p>
-              <p>
+              <h3 data-i18n="project4Title">HUB &amp; Cartes Bancaires — CENET</h3>
+              <p class="role" data-i18n="project4Role">Développeur Fullstack</p>
+              <p data-i18n="project4Desc">
                 Évolution du module de gestion des cartes bancaires sur <em>CENET</em>, application de gestion
                 des comptes bancaires pour les clients entreprises (CA &gt; 2,5 M€).
                 Développement front Angular et APIs Node.js / Express / MySQL.
@@ -332,8 +336,8 @@
       <div class="container">
         <header class="section-head reveal">
           <span class="section-num">03</span>
-          <h2>Travaillons ensemble</h2>
-          <p class="section-sub">Une question, une mission, un café virtuel ? La réponse arrive vite.</p>
+          <h2 data-i18n="contactTitle">Travaillons ensemble</h2>
+          <p class="section-sub" data-i18n="contactSubtitle">Une question, une mission, un café virtuel ? La réponse arrive vite.</p>
         </header>
 
         <div class="contact-grid">
@@ -345,7 +349,7 @@
 
           <a class="contact-card reveal" href="tel:+33760996054">
             <span class="c-icon" aria-hidden="true">☎</span>
-            <span class="c-label">Téléphone</span>
+            <span class="c-label" data-i18n="labelPhone">Téléphone</span>
             <span class="c-value">07 60 99 60 54</span>
           </a>
 
@@ -357,14 +361,14 @@
 
           <div class="contact-card reveal static">
             <span class="c-icon" aria-hidden="true">◎</span>
-            <span class="c-label">Localisation</span>
+            <span class="c-label" data-i18n="labelLocation">Localisation</span>
             <span class="c-value">Fresnes (94) · Île-de-France</span>
           </div>
         </div>
 
         <div class="contact-cta reveal">
-          <p><strong>Disponible ASAP</strong> — ouvert au CDI, à la mission freelance ou au portage.</p>
-          <a href="mailto:adekambiromaric@gmail.com?subject=Opportunit%C3%A9%20pour%20Oloufemi" class="btn btn-primary">Démarrer une conversation</a>
+          <p data-i18n="contactCta"><strong>Disponible ASAP</strong> — ouvert au CDI, à la mission freelance ou au portage.</p>
+          <a href="mailto:adekambiromaric@gmail.com?subject=Opportunit%C3%A9%20pour%20Oloufemi" class="btn btn-primary" data-i18n="contactCtaBtn">Démarrer une conversation</a>
         </div>
       </div>
     </section>
@@ -375,7 +379,7 @@
     <div class="container footer-wrap">
       <span>© <span id="year"></span> Oloufemi Romaric ADEKAMBI</span>
       <span class="footer-dot">·</span>
-      <span>Fait à la main avec HTML, CSS et un peu de JavaScript.</span>
+      <span data-i18n="footerText">Fait à la main avec HTML, CSS et un peu de JavaScript.</span>
     </div>
   </footer>
 
